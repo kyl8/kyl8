@@ -283,20 +283,20 @@
         <text x="432" y="40" text-anchor="end" font-size="10.5" fill="#736b6e" id="pin_1_stars" data-metric="pin_1_stars">★ 3</text>
         <text x="0" y="59" font-size="10.5" fill="#b2a8a5" id="pin_1_desc" data-metric="pin_1_desc">https://waluna.kyl8.dev/</text>
         <line x1="0" y1="80" x2="432" y2="80" stroke="#231e22" stroke-width="1"/>
-        <text x="0" y="97" font-size="12" font-weight="600" fill="#e8e2dc" id="pin_2_name" data-metric="pin_2_name">sweet-home</text>
-        <text x="366" y="97" text-anchor="end" font-size="10.5" fill="#d88c9a" id="pin_2_lang" data-metric="pin_2_lang">JavaScript</text>
+        <text x="0" y="97" font-size="12" font-weight="600" fill="#e8e2dc" id="pin_2_name" data-metric="pin_2_name">atlas</text>
+        <text x="366" y="97" text-anchor="end" font-size="10.5" fill="#d88c9a" id="pin_2_lang" data-metric="pin_2_lang">C++</text>
         <text x="432" y="97" text-anchor="end" font-size="10.5" fill="#736b6e" id="pin_2_stars" data-metric="pin_2_stars"></text>
-        <text x="0" y="116" font-size="10.5" fill="#b2a8a5" id="pin_2_desc" data-metric="pin_2_desc">extensible confectionery management system with stock con…</text>
+        <text x="0" y="116" font-size="10.5" fill="#b2a8a5" id="pin_2_desc" data-metric="pin_2_desc">A fast, extensible multipurpose CLI for Windows.</text>
         <line x1="0" y1="137" x2="432" y2="137" stroke="#231e22" stroke-width="1"/>
-        <text x="0" y="154" font-size="12" font-weight="600" fill="#e8e2dc" id="pin_3_name" data-metric="pin_3_name">kori</text>
-        <text x="366" y="154" text-anchor="end" font-size="10.5" fill="#d88c9a" id="pin_3_lang" data-metric="pin_3_lang">Python</text>
+        <text x="0" y="154" font-size="12" font-weight="600" fill="#e8e2dc" id="pin_3_name" data-metric="pin_3_name">—</text>
+        <text x="366" y="154" text-anchor="end" font-size="10.5" fill="#d88c9a" id="pin_3_lang" data-metric="pin_3_lang"></text>
         <text x="432" y="154" text-anchor="end" font-size="10.5" fill="#736b6e" id="pin_3_stars" data-metric="pin_3_stars"></text>
-        <text x="0" y="173" font-size="10.5" fill="#b2a8a5" id="pin_3_desc" data-metric="pin_3_desc">a simple tf-idf based anime recomendation system.</text>
+        <text x="0" y="173" font-size="10.5" fill="#b2a8a5" id="pin_3_desc" data-metric="pin_3_desc"></text>
         <line x1="0" y1="194" x2="432" y2="194" stroke="#231e22" stroke-width="1"/>
-        <text x="0" y="211" font-size="12" font-weight="600" fill="#e8e2dc" id="pin_4_name" data-metric="pin_4_name">aletheia</text>
-        <text x="366" y="211" text-anchor="end" font-size="10.5" fill="#d88c9a" id="pin_4_lang" data-metric="pin_4_lang">TypeScript</text>
+        <text x="0" y="211" font-size="12" font-weight="600" fill="#e8e2dc" id="pin_4_name" data-metric="pin_4_name">—</text>
+        <text x="366" y="211" text-anchor="end" font-size="10.5" fill="#d88c9a" id="pin_4_lang" data-metric="pin_4_lang"></text>
         <text x="432" y="211" text-anchor="end" font-size="10.5" fill="#736b6e" id="pin_4_stars" data-metric="pin_4_stars"></text>
-        <text x="0" y="230" font-size="10.5" fill="#b2a8a5" id="pin_4_desc" data-metric="pin_4_desc">Handy tools collection for your usage.</text>
+        <text x="0" y="230" font-size="10.5" fill="#b2a8a5" id="pin_4_desc" data-metric="pin_4_desc"></text>
       </g>
     </g>
 
