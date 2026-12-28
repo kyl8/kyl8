@@ -181,7 +181,7 @@
           <text x="202" y="0" font-size="11.5" fill="#1a1719" id="loc_data" data-metric="loc_data">1.40M</text>
 
           <text x="156" y="26" font-size="11" font-weight="600" fill="#a84e64">stars</text>
-          <text x="202" y="26" font-size="11.5" fill="#1a1719" id="star_data" data-metric="star_data">4</text>
+          <text x="202" y="26" font-size="11.5" fill="#1a1719" id="star_data" data-metric="star_data">5</text>
 
           <text x="308" y="0" font-size="11" font-weight="600" fill="#a84e64">prs</text>
           <text x="366" y="0" font-size="11.5" fill="#1a1719" id="prs_data" data-metric="prs_data">0</text>
