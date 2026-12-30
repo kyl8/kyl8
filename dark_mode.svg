@@ -187,7 +187,7 @@
           <text x="366" y="0" font-size="11.5" fill="#e8e2dc" id="prs_data" data-metric="prs_data">0</text>
 
           <text x="308" y="26" font-size="11" font-weight="600" fill="#d88c9a">streak</text>
-          <text x="366" y="26" font-size="11.5" fill="#e8e2dc" id="streak_data" data-metric="streak_data">3d</text>
+          <text x="366" y="26" font-size="11.5" fill="#e8e2dc" id="streak_data" data-metric="streak_data">0d</text>
         </g>
 
         <line x1="0" y1="156" x2="432" y2="156" stroke="#231e22" stroke-width="1"/>
@@ -195,15 +195,15 @@
         <!-- Flat language bar -->
         <g transform="translate(0, 174)">
           <rect x="0" y="0" width="432" height="5" rx="1" fill="#1a1719"/>
-          <rect id="lang_1_bar" data-metric="lang_1_bar" x="0" y="0" width="294" height="5" rx="1" fill="#d88c9a"/>
-          <rect id="lang_2_bar" data-metric="lang_2_bar" x="296" y="0" width="72" height="5" rx="1" fill="#6eb896"/>
-          <rect id="lang_3_bar" data-metric="lang_3_bar" x="370" y="0" width="43" height="5" rx="1" fill="#98a6d4"/>
-          <rect id="lang_4_bar" data-metric="lang_4_bar" x="415" y="0" width="17" height="5" rx="1" fill="#5c5559"/>
+          <rect id="lang_1_bar" data-metric="lang_1_bar" x="0" y="0" width="290" height="5" rx="1" fill="#d88c9a"/>
+          <rect id="lang_2_bar" data-metric="lang_2_bar" x="292" y="0" width="72" height="5" rx="1" fill="#6eb896"/>
+          <rect id="lang_3_bar" data-metric="lang_3_bar" x="366" y="0" width="43" height="5" rx="1" fill="#98a6d4"/>
+          <rect id="lang_4_bar" data-metric="lang_4_bar" x="411" y="0" width="21" height="5" rx="1" fill="#5c5559"/>
 
           <g transform="translate(0, 22)">
             <rect x="0" y="-7" width="6" height="6" fill="#d88c9a"/>
             <text x="11" y="-1" font-size="10.5" fill="#b2a8a5" id="lang_1_name" data-metric="lang_1_name">C#</text>
-            <text x="94" y="-1" text-anchor="end" font-size="10" fill="#736b6e" id="lang_1_pct" data-metric="lang_1_pct">69%</text>
+            <text x="94" y="-1" text-anchor="end" font-size="10" fill="#736b6e" id="lang_1_pct" data-metric="lang_1_pct">68%</text>
             <rect x="110" y="-7" width="6" height="6" fill="#6eb896"/>
             <text x="121" y="-1" font-size="10.5" fill="#b2a8a5" id="lang_2_name" data-metric="lang_2_name">C++</text>
             <text x="204" y="-1" text-anchor="end" font-size="10" fill="#736b6e" id="lang_2_pct" data-metric="lang_2_pct">17%</text>
@@ -212,7 +212,7 @@
             <text x="314" y="-1" text-anchor="end" font-size="10" fill="#736b6e" id="lang_3_pct" data-metric="lang_3_pct">10%</text>
             <rect x="330" y="-7" width="6" height="6" fill="#5c5559"/>
             <text x="341" y="-1" font-size="10.5" fill="#b2a8a5" id="lang_4_name" data-metric="lang_4_name">Rust</text>
-            <text x="424" y="-1" text-anchor="end" font-size="10" fill="#736b6e" id="lang_4_pct" data-metric="lang_4_pct">4%</text>
+            <text x="424" y="-1" text-anchor="end" font-size="10" fill="#736b6e" id="lang_4_pct" data-metric="lang_4_pct">5%</text>
           </g>
           <text x="0" y="0" opacity="0" font-size="1" id="languages_data" data-metric="languages_data">C# · C++ · TypeScr · Rust</text>
         </g>
@@ -310,6 +310,6 @@
       <text x="32" y="11" text-anchor="middle" class="vit_dark_ws2" font-size="10">2</text>
     </g>
 
-    <text x="820" y="366" text-anchor="end" font-size="10.5" fill="#736b6e">synced <tspan id="updated_at" data-metric="updated_at" fill="#b2a8a5">2026-12-29</tspan></text>
+    <text x="820" y="366" text-anchor="end" font-size="10.5" fill="#736b6e">synced <tspan id="updated_at" data-metric="updated_at" fill="#b2a8a5">2026-12-30</tspan></text>
   </g>
 </svg>
