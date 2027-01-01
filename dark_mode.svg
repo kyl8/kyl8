@@ -310,6 +310,6 @@
       <text x="32" y="11" text-anchor="middle" class="vit_dark_ws2" font-size="10">2</text>
     </g>
 
-    <text x="820" y="366" text-anchor="end" font-size="10.5" fill="#736b6e">synced <tspan id="updated_at" data-metric="updated_at" fill="#b2a8a5">2026-12-31</tspan></text>
+    <text x="820" y="366" text-anchor="end" font-size="10.5" fill="#736b6e">synced <tspan id="updated_at" data-metric="updated_at" fill="#b2a8a5">2027-01-01</tspan></text>
   </g>
 </svg>
