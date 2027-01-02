@@ -172,7 +172,7 @@
         <!-- 3-col telemetry matrix -->
         <g transform="translate(0, 110)">
           <text x="0" y="0" font-size="11" font-weight="600" fill="#d88c9a">commits</text>
-          <text x="64" y="0" font-size="11.5" fill="#e8e2dc" id="commit_data" data-metric="commit_data">99</text>
+          <text x="64" y="0" font-size="11.5" fill="#e8e2dc" id="commit_data" data-metric="commit_data">100</text>
 
           <text x="0" y="26" font-size="11" font-weight="600" fill="#d88c9a">repos</text>
           <text x="64" y="26" font-size="11.5" fill="#e8e2dc" id="repo_data" data-metric="repo_data">33</text>
@@ -187,7 +187,7 @@
           <text x="366" y="0" font-size="11.5" fill="#e8e2dc" id="prs_data" data-metric="prs_data">0</text>
 
           <text x="308" y="26" font-size="11" font-weight="600" fill="#d88c9a">streak</text>
-          <text x="366" y="26" font-size="11.5" fill="#e8e2dc" id="streak_data" data-metric="streak_data">2d</text>
+          <text x="366" y="26" font-size="11.5" fill="#e8e2dc" id="streak_data" data-metric="streak_data">3d</text>
         </g>
 
         <line x1="0" y1="156" x2="432" y2="156" stroke="#231e22" stroke-width="1"/>
@@ -310,6 +310,6 @@
       <text x="32" y="11" text-anchor="middle" class="vit_dark_ws2" font-size="10">2</text>
     </g>
 
-    <text x="820" y="366" text-anchor="end" font-size="10.5" fill="#736b6e">synced <tspan id="updated_at" data-metric="updated_at" fill="#b2a8a5">2027-01-01</tspan></text>
+    <text x="820" y="366" text-anchor="end" font-size="10.5" fill="#736b6e">synced <tspan id="updated_at" data-metric="updated_at" fill="#b2a8a5">2027-01-02</tspan></text>
   </g>
 </svg>
